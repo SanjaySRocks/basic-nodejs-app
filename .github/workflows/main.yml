@@ -18,7 +18,7 @@ jobs:
           username: ubuntu
           key: ${{ secrets.EC2_SSH_KEY }}
           script: |
-            cd /root/app/basic-nodejs-app
+            cd /home/ubuntu/app/basic-nodejs-app
             git pull origin main
             npm install
             pm2 restart nodejs-app || pm2 start server.js --name nodejs-app
