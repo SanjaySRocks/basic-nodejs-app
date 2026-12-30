@@ -9,6 +9,10 @@ app.get("/", (req, res) => {
     res.send("Server is running!");
 });
 
+app.get("/home", (req, res) => {
+    res.send("This is home route");
+});
+
 app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
 });
